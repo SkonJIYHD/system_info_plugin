@@ -1,0 +1,28 @@
+{
+  "section_system": "システム情報",
+  "section_hardware": "ハードウェア状態",
+  "section_memory": "メモリ使用量",
+  "section_storage": "環境とストレージ",
+  
+  "label_os_type": "OSタイプ",
+  "label_os_version": "OSバージョン",
+  "label_cpu_physical": "CPU物理コア",
+  "label_cpu_total": "CPU総コア数",
+  "label_cpu_usage": "CPU使用率",
+  "label_mem_used": "使用メモリ",
+  "label_mem_total": "総メモリ",
+  "label_mem_available": "利用可能なメモリ",
+  "label_disk_usage": "ディスク使用率",
+  "label_disk_total": "ディスク総量",
+  "label_python_version": "Pythonバージョン",
+  "label_bot_version": "Botバージョン",
+  
+  "os_windows": "Windows",
+  "os_linux": "Linux",
+  "os_darwin": "macOS",
+  
+  "error_psutil_missing": "エラー：psutilライブラリがインストールされていません。",
+  "error_image_failed": "画像生成に失敗しました",
+  "error_failed": "情報の取得に失敗しました",
+  "success_sent": "ステータス画像を送信しました"
+}

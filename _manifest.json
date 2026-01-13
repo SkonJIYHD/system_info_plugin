@@ -1,0 +1,74 @@
+{
+  "manifest_version": 1,
+  "name": "系统信息插件 (System Info Plugin)",
+  "version": "1.0.0",
+  "description": "获取系统信息和MaiBot版本信息，并以图片形式展示。支持双系统字体、i18n多语言、配置文件自动生成",
+  "author": {
+    "name": "MaiBot用户",
+    "url": ""
+  },
+  "license": "GPL-v3.0-or-later",
+  "host_application": {
+    "min_version": "0.12.0"
+  },
+  "keywords": [
+    "system",
+    "info",
+    "status",
+    "version",
+    "hardware",
+    "i18n",
+    "multilingual"
+  ],
+  "categories": [
+    "System",
+    "Utility"
+  ],
+  "default_locale": "zh-CN",
+  "supported_locales": [
+    "zh-CN",
+    "en",
+    "ja",
+    "ko"
+  ],
+  "plugin_info": {
+    "is_built_in": false,
+    "plugin_type": "utility",
+    "components": [
+      {
+        "type": "command",
+        "name": "info",
+        "description": "获取系统信息和MaiBot版本信息",
+        "pattern": "/info [lang]"
+      }
+    ],
+    "features": [
+      "显示当前系统信息",
+      "显示MaiBot版本信息",
+      "生成系统状态图片",
+      "双系统字体自动切换(Windows/Linux/macOS)",
+      "多语言支持(zh-CN/en/ja/ko)",
+      "配置文件自动生成",
+      "支持语言参数: /info en, /info ja"
+    ],
+    "configuration": {
+      "auto_generate_config": true,
+      "config_file": "config.toml"
+    }
+  },
+  "id": "user.system_info_plugin",
+  "changelog": {
+    "2.0.0": [
+      "新增双系统字体自动切换支持",
+      "新增i18n多语言支持(中文/英文/日文/韩文)",
+      "新增配置文件自动生成功能",
+      "新增语言参数支持: /info en, /info ja",
+      "新增磁盘总量显示",
+      "优化代码结构和错误处理"
+    ],
+    "1.0.0": [
+      "初始版本发布",
+      "基础系统信息展示功能"
+    ]
+  }
+}

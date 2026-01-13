@@ -1,0 +1,28 @@
+{
+  "section_system": "系统信息",
+  "section_hardware": "硬件状态",
+  "section_memory": "内存占用",
+  "section_storage": "环境与存储",
+  
+  "label_os_type": "系统类型",
+  "label_os_version": "系统版本",
+  "label_cpu_physical": "CPU 物理核心",
+  "label_cpu_total": "CPU 总核心",
+  "label_cpu_usage": "CPU 已使用",
+  "label_mem_used": "已用内存",
+  "label_mem_total": "总共内存",
+  "label_mem_available": "可用内存",
+  "label_disk_usage": "磁盘占用",
+  "label_disk_total": "磁盘总量",
+  "label_python_version": "Python版本",
+  "label_bot_version": "Bot版本",
+  
+  "os_windows": "Windows",
+  "os_linux": "Linux",
+  "os_darwin": "macOS",
+  
+  "error_psutil_missing": "错误：未安装 psutil 库。",
+  "error_image_failed": "图片生成失败",
+  "error_failed": "获取失败",
+  "success_sent": "成功发送状态图"
+}

@@ -1,0 +1,28 @@
+{
+  "section_system": "시스템 정보",
+  "section_hardware": "하드웨어 상태",
+  "section_memory": "메모리 사용량",
+  "section_storage": "환경 및 저장소",
+  
+  "label_os_type": "OS 유형",
+  "label_os_version": "OS 버전",
+  "label_cpu_physical": "CPU 물리 코어",
+  "label_cpu_total": "CPU 총 코어",
+  "label_cpu_usage": "CPU 사용률",
+  "label_mem_used": "사용 메모리",
+  "label_mem_total": "총 메모리",
+  "label_mem_available": "사용 가능한 메모리",
+  "label_disk_usage": "디스크 사용률",
+  "label_disk_total": "디스크 총량",
+  "label_python_version": "Python 버전",
+  "label_bot_version": "Bot 버전",
+  
+  "os_windows": "Windows",
+  "os_linux": "Linux",
+  "os_darwin": "macOS",
+  
+  "error_psutil_missing": "오류: psutil 라이브러리가 설치되어 있지 않습니다.",
+  "error_image_failed": "이미지 생성 실패",
+  "error_failed": "정보 가져오기 실패",
+  "success_sent": "상태 이미지를 성공적으로 전송했습니다"
+}

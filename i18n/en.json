@@ -1,0 +1,28 @@
+{
+  "section_system": "System Information",
+  "section_hardware": "Hardware Status",
+  "section_memory": "Memory Usage",
+  "section_storage": "Environment & Storage",
+  
+  "label_os_type": "OS Type",
+  "label_os_version": "OS Version",
+  "label_cpu_physical": "CPU Physical Cores",
+  "label_cpu_total": "CPU Total Cores",
+  "label_cpu_usage": "CPU Usage",
+  "label_mem_used": "Used Memory",
+  "label_mem_total": "Total Memory",
+  "label_mem_available": "Available Memory",
+  "label_disk_usage": "Disk Usage",
+  "label_disk_total": "Disk Total",
+  "label_python_version": "Python Version",
+  "label_bot_version": "Bot Version",
+  
+  "os_windows": "Windows",
+  "os_linux": "Linux",
+  "os_darwin": "macOS",
+  
+  "error_psutil_missing": "Error: psutil library is not installed.",
+  "error_image_failed": "Image generation failed",
+  "error_failed": "Failed to get information",
+  "success_sent": "Status image sent successfully"
+}

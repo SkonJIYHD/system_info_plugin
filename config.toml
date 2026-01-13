@@ -1,0 +1,16 @@
+[plugin]
+enabled = true
+language = "zh-CN"
+theme = "light"
+show_footer = true
+
+[display]
+cpu = true
+memory = true
+disk = true
+python_version = true
+bot_version = true
+
+[fonts]
+prefer_windows_fonts = false
+custom_font_list = []

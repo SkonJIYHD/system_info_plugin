@@ -1,0 +1,11 @@
+# system_info_plugin 依赖
+# MaiBot 0.12.2
+
+# 系统信息获取
+psutil>=5.9.0
+
+# 图表生成
+matplotlib>=3.7.0
+
+# TOML配置支持
+toml>=0.10.2
